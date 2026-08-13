@@ -1,0 +1,247 @@
+@charset "UTF-8";
+
+
+
+
+/* BASE STYLE */
+body {
+  font-family: Arial, sans-serif; /* Sets default font */
+  margin: 0;  /* Removes default browser margin */
+  padding: 0; /* Removes default browser padding */
+  background: #f4f6f9; /* Light gray background */
+  color: #333; /* Default text color (dark gray) */
+  display : flex; /* Makes body a flex container */
+  align-items : center; /* Centers items vertically */
+  flex-direction : column; /* Arranges children in column */
+  justify-content : center; /* Centers items horizontally */
+  
+  /*  
+  height : 100vh;
+  width : 100vw;
+  */
+}
+
+h1, h2 {  /* css for both h1 and h2 */
+  text-align: center;  /* Centers heading text */
+  margin: 20px 0; /* Adds vertical spacing */
+  color: #222;
+}
+
+/* sampleops.jsp : for making header blue */
+.blue{
+  text-align: center; /* Centers text */
+  margin: 20px 0;  /* Vertical spacing */
+  color: #0000ff; /* Blue text */
+}
+
+a {
+  text-decoration: none; /* Removes underline from links */
+}
+
+button {
+    cursor: pointer;  /* Changes cursor to pointer */
+    padding: 6px 10px; /* Button padding */
+    margin: 2px; /* Small spacing around */
+    border: none; /* Removes border */
+    border-radius: 4px;  /* Rounded corners */
+    font-size: 14px; /* Font size */
+    color: white; /* White text */
+    background: #007BFF;
+}
+.menu
+{
+    text-align : center; /* Centers menu content */
+}
+
+
+
+
+
+
+
+/* =========================
+   Header & Navigation
+========================= */
+header {
+ /* background: #007BFF; */
+  color: white;
+  padding: 15px;
+  text-align: center; /* Center text */
+}
+
+header h1 {
+  margin: 0; /* Remove extra margin */
+}
+
+nav {
+  margin-top: 30px; /* Space above nav */
+}
+
+nav a { /* css for a tag inside the nav */
+  margin: 0 10px;
+  padding: 8px 12px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  transition: background 0.3s;  /* Smooth hover effect */
+}
+
+nav a:hover { /* css for a tag inside the nav */
+  background: rgba(255, 255, 255, 0.4);
+}
+
+
+
+
+
+
+/* =========================
+   Form Styles
+========================= */
+form {
+  max-width: 500px; /* set max width */
+  margin: 20px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);  /* added shadow */
+}
+
+form label { /* css for label tag inside the form */
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+form input,
+form select { /* css for input,select tag inside the form */
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+form button { /* css for button tag inside the form */
+  width: 100%;
+  padding: 10px;
+  background: #007BFF;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+}
+
+form button:hover { /* css for button tag inside the form */
+  background: #0056b3;
+}
+
+
+
+
+
+
+
+/* =========================
+   Table Styles
+========================= */
+table {
+  width: 100%; /* Table spans full container width */
+  margin: 20px auto; /* Center table with vertical spacing */
+  border-collapse: collapse; /* Remove double borders */
+  background: white; /* White background */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1); /*  shadow */
+}
+
+table th,
+table td { /* css for th and td tag inside the tabel */
+  border: 1px solid #ddd; /* Light gray border */
+  padding: 10px; /* Inner spacing */
+  text-align: center; /* Center text */
+}
+
+table th {
+  background: #007BFF; /* Blue background for headers */
+  color: white; /* White header text */
+}
+
+table tr:nth-child(even) {
+  background: #f9f9f9; /* Gray background for even rows */
+}
+
+
+
+
+
+/* =========================
+   Table Forms (inside <td>)
+   Used in viewsample.jsp
+========================= */
+.table-form {
+  display: inline;          /*  make inline so it stays inside td */
+  background: transparent;  /*  remove background card */
+  box-shadow: none;         /*  no shadow */
+  padding: 0;               /*  reset padding */
+  margin: 0;                /*  reset margin */
+  border-radius: 0;         /*  no rounded box */
+}
+
+.form-button {
+  width: auto;              /*  button auto sized */
+  padding: 6px 12px;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  border: none;
+  color: white;
+  background: #007BFF;
+}
+
+.form-button:hover {
+  background: #0056b3;
+}
+
+.form-filter {
+	width : 130px;
+}
+
+
+
+
+
+/* =========================
+   Pagination
+   used in viewsample.jsp
+========================= */
+.pagination {
+  margin: 20px auto; /* Center pagination */
+  display: flex; /* Horizontal layout */
+  justify-content: center; /* Center items */
+  align-items: center; /* Vertical alignment */
+  gap: 12px; /* Spacing between links */
+}
+
+.pagination a{
+    padding: 6px 12px; /* Padding inside links */
+    border: none; /* Remove default border */
+    background: #007BFF; /* Blue background */
+    color: white; /* White text */
+    border-radius: 4px; /* Rounded corners */
+}
+
+.disabled {
+  padding: 6px 12px; /* Same padding as normal link */
+  background: #ccc; /* Gray background for disabled */
+  color: #666; /* Dark gray text */
+  cursor: default;
+  pointer-events: none; /* Makes disabled unclickable */
+  border-radius: 4px;
+}
+
+.center {
+    background: #fff; /* White background */
+    padding: 30px; /* Inner spacing */
+    border-radius: 12px; /* Rounded corners */
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1); /*  shadow */
+    width: 350px; /* Fixed width */
+    text-align: center; /* Center text inside */
+}
